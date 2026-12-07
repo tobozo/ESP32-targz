@@ -102,10 +102,10 @@ struct header_translated_s
   unsigned long long checksum;
   enum entry_type_e type;
   char link_target[101];
-  char ustar_indicator[6];
+  char ustar_indicator[7];
   char ustar_version[3];
-  char user_name[32];
-  char group_name[32];
+  char user_name[33];
+  char group_name[33];
   unsigned long long device_major;
   unsigned long long device_minor;
 };
